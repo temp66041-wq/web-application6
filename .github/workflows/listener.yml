@@ -1,0 +1,10 @@
+name: Web app Workflow
+
+оп:
+  workflow_dispatch:
+  
+jobs: 
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "web application workflow is running"
